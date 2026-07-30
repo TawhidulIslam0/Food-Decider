@@ -2,7 +2,7 @@
 
 A Flutter **Web** app that helps indecisive humans quickly decide **what to eat**. Users sign up, add foods to a personal list stored in **Cloud Firestore**, and tap **Randomize** to get a suggestion. The app uses **Firebase Authentication**, **Firestore**, **Firebase Hosting**, and **IntelliToggle** feature flags to safely roll out UI capabilities.
 
-> **Live Demo:** _<ADD YOUR HOSTING URL HERE>_  
+> **Live Demo:** https://group4-fall-2025.web.app
 > **Firebase Project ID:** `group4-fall-2025`
 
 ---
